@@ -1,0 +1,13 @@
+//0-Creacion de menu para elegir funcion
+//1-Crear la lista
+//2-Retornar la cantidad de elementos de una lista
+//3-Agregar al final de la lista
+//4-Agregar al inicio de la lista
+5-Agregar despues de una posicion determinada
+6-Eliminar elemento del inicio de la lista
+7-Eliminar elemento del final de la lista
+8-Eliminar elemento de una posicion determinada
+//9-Retornar si la lista esta vacia
+//10-Mostrar en pantalla la lista
+11-Ordenar de mayor a menor una lista
+//12-Finalizar el programa
